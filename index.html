@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A To Z All Electrician — 24/7 Electrical Repairs &amp; Installations in Varanasi</title>
+  <meta name="description" content="A To Z All Electrician in Varanasi, India. 24/7 emergency electrical repairs, house wiring, short circuit fixes, inverter setup, AC lines & safety audits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- 24/7 Emergency Dispatch Banner -->
+  <div class="dispatch-banner">
+    <div class="dispatch-inner">
+      <span class="status-live"><span class="status-dot"></span>24/7 Emergency Dispatch Active — Varanasi</span>
+      <span>Short Circuit · Tripping MCB · Power Failure · Urgent Repairs</span>
+      <a href="#services" class="dispatch-link">Request Service &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-grid">
+      <a href="#top" class="brand" aria-label="A To Z All Electrician home">
+        <span class="brand-icon">AZ</span>
+        <div>
+          <div class="brand-name">A To Z All Electrician</div>
+          <div class="brand-sub">Varanasi · India</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#standards">Safety</a>
+        <a href="#coverage">Areas</a>
+        <a href="#dispatch">Dispatch</a>
+      </nav>
+
+      <a href="#dispatch" class="btn btn-amber">24/7 Dispatch</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Live Circuit-Node Pulse Canvas -->
+    <section class="hero" aria-label="Hero">
+      <canvas id="circuit-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div>
+          <div class="hero-kicker">High-Voltage Service Desk // Varanasi</div>
+          <h1 class="hero-title">
+            24/7 <span>Electrical</span><br />
+            Repairs &amp;<br />
+            Installations.
+          </h1>
+          <p class="hero-desc">
+            From urgent short-circuit troubleshooting to complete home wiring, inverter setups, AC power lines, and electrical safety audits across Varanasi. Fast arrival, clean workmanship, zero guesswork.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-amber">Explore Service Matrix &rarr;</a>
+            <a href="#dispatch" class="btn btn-outline">Check Service Coverage</a>
+          </div>
+        </div>
+
+        <aside class="console-card" aria-label="Dispatch summary">
+          <div class="console-head">
+            <span>Dispatch Console</span>
+            <span>● Online</span>
+          </div>
+          <div class="console-grid">
+            <div class="console-row">
+              <span class="console-label">Service Zone</span>
+              <span class="console-val">Varanasi, UP, India</span>
+            </div>
+            <div class="console-row">
+              <span class="console-label">Availability</span>
+              <span class="console-val">24 Hours / 7 Days</span>
+            </div>
+            <div class="console-row">
+              <span class="console-label">Specialties</span>
+              <span class="console-val">Home · Shop · Office</span>
+            </div>
+            <div class="console-row">
+              <span class="console-label">Emergency</span>
+              <span class="console-val">Short Circuit &amp; MCB</span>
+            </div>
+            <div class="console-row">
+              <span class="console-label">Maps</span>
+              <span class="console-val">
+                <a href="https://maps.google.com/?q=Varanasi%20Uttar%20Pradesh%20India" target="_blank" rel="noopener noreferrer" style="color:var(--amber); text-decoration:underline;">Open Varanasi Map &rarr;</a>
+              </span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Service Matrix -->
+    <section id="services" class="section section-border">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 // Service Matrix</p>
+          <h2 class="section-title">Filter Electrical Services</h2>
+        </div>
+        <p style="font-size:0.8rem; color:var(--muted); max-width:44ch;">
+          Select a category below to filter residential, commercial, and emergency electrical work handled across Varanasi.
+        </p>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="Service categories">
+        <button class="tab-btn active" type="button" data-filter="all">All Services</button>
+        <button class="tab-btn" type="button" data-filter="wiring">Wiring</button>
+        <button class="tab-btn" type="button" data-filter="emergency">Short Circuit</button>
+        <button class="tab-btn" type="button" data-filter="inverter">Inverter</button>
+        <button class="tab-btn" type="button" data-filter="ac">AC Line</button>
+        <button class="tab-btn" type="button" data-filter="audit">Safety Audit</button>
+      </div>
+
+      <div class="matrix-grid" id="service-matrix">
+        <article class="svc-card" data-category="wiring">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-01</span>
+              <span class="svc-badge">Wiring</span>
+            </div>
+            <h3 class="svc-name">Full House &amp; Shop Wiring</h3>
+            <p class="svc-desc">New concealed or open conduit wiring, modular switchboards, distribution boxes, and balanced load planning.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--muted);">Residential / Commercial</span>
+            <a href="#dispatch" class="svc-action">Book &rarr;</a>
+          </div>
+        </article>
+
+        <article class="svc-card" data-category="emergency">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-02</span>
+              <span class="svc-badge">24/7 Urgent</span>
+            </div>
+            <h3 class="svc-name">Short Circuit &amp; Tripping Fix</h3>
+            <p class="svc-desc">Rapid fault tracing for burning smells, sparking sockets, tripping MCB/RCCB breakers, and sudden power outages.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--amber);">Priority Dispatch</span>
+            <a href="#dispatch" class="svc-action">Dispatch &rarr;</a>
+          </div>
+        </article>
+
+        <article class="svc-card" data-category="inverter">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-03</span>
+              <span class="svc-badge">Backup Power</span>
+            </div>
+            <h3 class="svc-name">Inverter &amp; Battery Setup</h3>
+            <p class="svc-desc">Clean inverter wiring, changeover switches, battery bank setup, and dedicated backup line routing for essential rooms.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--muted);">Single / Double Battery</span>
+            <a href="#dispatch" class="svc-action">Book &rarr;</a>
+          </div>
+        </article>
+
+        <article class="svc-card" data-category="ac">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-04</span>
+              <span class="svc-badge">Heavy Load</span>
+            </div>
+            <h3 class="svc-name">AC Power Line &amp; Stabilizer</h3>
+            <p class="svc-desc">Dedicated heavy-gauge AC lines, 20A/32A socket points, metal-clad MCB isolators, and voltage stabilizer installation.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--muted);">Split &amp; Window AC</span>
+            <a href="#dispatch" class="svc-action">Book &rarr;</a>
+          </div>
+        </article>
+
+        <article class="svc-card" data-category="audit">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-05</span>
+              <span class="svc-badge">Inspection</span>
+            </div>
+            <h3 class="svc-name">Electrical Safety Audit</h3>
+            <p class="svc-desc">Earthing check, insulation testing, load balancing, and thermal/loose-joint inspection to prevent costly failures.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--muted);">Full Report</span>
+            <a href="#dispatch" class="svc-action">Schedule &rarr;</a>
+          </div>
+        </article>
+
+        <article class="svc-card" data-category="wiring">
+          <div>
+            <div class="svc-meta">
+              <span class="svc-code">EL-06</span>
+              <span class="svc-badge">Fixtures</span>
+            </div>
+            <h3 class="svc-name">Lights, Fans &amp; Geyser Points</h3>
+            <p class="svc-desc">Ceiling fans, exhaust fans, LED panel lights, chandeliers, geyser power points, and outdoor security lighting.</p>
+          </div>
+          <div class="svc-foot">
+            <span style="color:var(--muted);">Same-Day Available</span>
+            <a href="#dispatch" class="svc-action">Book &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Standards -->
+    <section id="standards" class="section section-border">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 // Operating Standards</p>
+          <h2 class="section-title">Built for Safe Power</h2>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-cell">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Emergency Response</div>
+          <p class="stat-note">Day and night fault finding when power fails or breakers won't reset.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Tested Circuits</div>
+          <p class="stat-note">Proper earthing, polarity, and load verification before handing over.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">A–Z</div>
+          <div class="stat-label">Complete Scope</div>
+          <p class="stat-note">Small switch repairs to full building wiring, inverters, and AC lines.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">VNS</div>
+          <div class="stat-label">Local Varanasi Team</div>
+          <p class="stat-note">Fast dispatch across residential colonies, markets, and offices.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section id="coverage" class="section section-border">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 // Varanasi Coverage</p>
+          <h2 class="section-title">Areas We Serve</h2>
+        </div>
+      </div>
+
+      <div class="areas-grid">
+        <div class="area-pill"><span>//</span>Sigra</div>
+        <div class="area-pill"><span>//</span>Lanka &amp; BHU</div>
+        <div class="area-pill"><span>//</span>Cantt</div>
+        <div class="area-pill"><span>//</span>Mahmoorganj</div>
+        <div class="area-pill"><span>//</span>Bhelupur</div>
+        <div class="area-pill"><span>//</span>Sarnath</div>
+        <div class="area-pill"><span>//</span>Orderly Bazar</div>
+        <div class="area-pill"><span>//</span>Shivpur</div>
+      </div>
+    </section>
+
+    <!-- Dispatch CTA -->
+    <section id="dispatch" class="section">
+      <div class="console-card" style="padding:2.5rem 2rem; border-width:2px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.5rem;">
+          <div>
+            <p class="eyebrow">04 // Request Electrician</p>
+            <h2 class="section-title">Need Power Fixed Right Now?</h2>
+            <p style="font-size:0.86rem; color:var(--muted); margin-top:0.65rem; max-width:52ch;">
+              A To Z All Electrician covers emergency repairs, wiring upgrades, inverters, AC lines, and safety audits across Varanasi. Open Google Maps for our service zone or jump back to pick a service.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem;">
+            <a href="https://maps.google.com/?q=Varanasi%20Uttar%20Pradesh%20India" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Open Varanasi Map &rarr;</a>
+            <a href="#services" class="btn btn-outline">View Service Matrix</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 A To Z All Electrician · Varanasi, Uttar Pradesh, India</span>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#standards">Safety</a>
+        <a href="#coverage">Areas</a>
+        <a href="https://maps.google.com/?q=Varanasi%20Uttar%20Pradesh%20India" target="_blank" rel="noopener noreferrer">Map</a>
+        <a href="#top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Interactive Service Matrix Filter Tabs
+      const tabs = document.querySelectorAll('.tab-btn');
+      const cards = document.querySelectorAll('.svc-card');
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tabs.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          cards.forEach((card) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // 2. Live Circuit-Node Pulse Canvas
+      const canvas = document.getElementById('circuit-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let nodes = [];
+
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        w = rect.width;
+        h = rect.height;
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = Math.max(18, Math.floor((w * h) / 28000));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          phase: Math.random() * Math.PI * 2
+        }));
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+
+      function draw(now) {
+        const t = now * 0.002;
+        ctx.clearRect(0, 0, w, h);
+
+        // Subtle orthogonal grid lines
+        ctx.strokeStyle = 'rgba(45, 51, 61, 0.35)';
+        ctx.lineWidth = 1;
+        const step = 64;
+        for (let x = 0; x < w; x += step) {
+          ctx.beginPath();
+          ctx.moveTo(x, 0);
+          ctx.lineTo(x, h);
+          ctx.stroke();
+        }
+        for (let y = 0; y < h; y += step) {
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(w, y);
+          ctx.stroke();
+        }
+
+        // Update and connect nodes with pulsing circuit traces
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          if (!reduceMotion) {
+            a.x += a.vx;
+            a.y += a.vy;
+            if (a.x < 0 || a.x > w) a.vx *= -1;
+            if (a.y < 0 || a.y > h) a.vy *= -1;
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 170) {
+              const alpha = (1 - dist / 170) * 0.35;
+              ctx.strokeStyle = `rgba(255, 184, 0, ${alpha.toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.stroke();
+            }
+          }
+
+          const pulse = 0.5 + 0.5 * Math.sin(t + a.phase);
+          ctx.fillStyle = `rgba(255, 184, 0, ${(0.35 + pulse * 0.55).toFixed(2)})`;
+          ctx.fillRect(a.x - 2.5, a.y - 2.5, 5, 5);
+        }
+
+        if (!reduceMotion) requestAnimationFrame(draw);
+      }
+
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>
